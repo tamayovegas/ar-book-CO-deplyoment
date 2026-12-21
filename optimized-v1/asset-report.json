@@ -1,0 +1,132 @@
+{
+  "models": [
+    {
+      "name": "armadillo1.glb",
+      "original": 2994880,
+      "optimized": 368856,
+      "cold_bytes": 1229512,
+      "animations": 0
+    },
+    {
+      "name": "armadillo2.glb",
+      "original": 4856680,
+      "optimized": 556224,
+      "cold_bytes": 2379329,
+      "animations": 0
+    },
+    {
+      "name": "crab1.glb",
+      "original": 3330576,
+      "optimized": 375592,
+      "cold_bytes": 1422133,
+      "animations": 0
+    },
+    {
+      "name": "crab2.glb",
+      "original": 5191912,
+      "optimized": 562496,
+      "cold_bytes": 2571486,
+      "animations": 0
+    },
+    {
+      "name": "crab3.glb",
+      "original": 5767188,
+      "optimized": 642468,
+      "cold_bytes": 2836542,
+      "animations": 0
+    },
+    {
+      "name": "iguana1.glb",
+      "original": 3160148,
+      "optimized": 371584,
+      "cold_bytes": 1340361,
+      "animations": 0
+    },
+    {
+      "name": "iguana2.glb",
+      "original": 5026424,
+      "optimized": 563436,
+      "cold_bytes": 2494662,
+      "animations": 0
+    },
+    {
+      "name": "iguana3.glb",
+      "original": 2956308,
+      "optimized": 353176,
+      "cold_bytes": 1234308,
+      "animations": 0
+    },
+    {
+      "name": "iguana4.glb",
+      "original": 5597468,
+      "optimized": 639168,
+      "cold_bytes": 2755478,
+      "animations": 0
+    }
+  ],
+  "original_bytes": 38881584,
+  "optimized_total_bytes": 7264780,
+  "unique_texture_count": 10,
+  "texture_variants": [
+    {
+      "file": "5235c76dc83c430d088c7f5a.jpg",
+      "original": 609955,
+      "optimized": 172451,
+      "psnr_db": 49.9
+    },
+    {
+      "file": "f0cb5dd196a576a309fa341e.jpg",
+      "original": 867798,
+      "optimized": 287048,
+      "psnr_db": 46.69
+    },
+    {
+      "file": "24d3fd6bfc840f079ac5f947.jpg",
+      "original": 680683,
+      "optimized": 272729,
+      "psnr_db": 46.28
+    },
+    {
+      "file": "7e0f6c25067c77932b450c1e.jpg",
+      "original": 467385,
+      "optimized": 128428,
+      "psnr_db": 51.04
+    },
+    {
+      "file": "33ef08bd166f33fcfbcda3cb.jpg",
+      "original": 1279279,
+      "optimized": 825662,
+      "psnr_db": 46.34
+    },
+    {
+      "file": "e7bf3b19b81500fc2ca713ea.jpg",
+      "original": 568207,
+      "optimized": 189021,
+      "psnr_db": 48.49
+    },
+    {
+      "file": "5252a9db71eea5ee13f056c8.jpg",
+      "original": 507531,
+      "optimized": 220495,
+      "psnr_db": 46.78
+    },
+    {
+      "file": "f786948d5df8b22ea165f5ab.jpg",
+      "original": 796346,
+      "optimized": 314313,
+      "psnr_db": 45.58
+    },
+    {
+      "file": "61fed31d5b8b632ab33ebf09.jpg",
+      "original": 495264,
+      "optimized": 185084,
+      "psnr_db": 48.91
+    },
+    {
+      "file": "e5df9b4491276e6257f54b9d.jpg",
+      "original": 629921,
+      "optimized": 236549,
+      "psnr_db": 47.29
+    }
+  ]
+}
